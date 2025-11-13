@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Dados de Inscrição</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Gerador de Dados de Inscrição</h1>
+            <p class="description">Gere nomes, emails e números de telefone brasileiros aleatórios</p>
+        </header>
+
+        <div class="alert alert-success" id="successAlert">
+            Dados gerados com sucesso! Verifique os resultados abaixo.
+        </div>
+
+        <div class="alert alert-error" id="errorAlert">
+            Ocorreu um erro ao gerar os dados. Verifique se o arquivo de dados está correto.
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <label for="emailDomain">Domínio do Email:</label>
+                <select id="emailDomain">
+                    <option value="aleatorio">Aleatório (Todos os domínios)</option>
+                    <option value="gmail.com">Apenas Gmail</option>
+                    <option value="hotmail.com">Apenas Hotmail</option>
+                    <option value="yahoo.com">Apenas Yahoo</option>
+                    <option value="outlook.com">Apenas Outlook</option>
+                    <option value="icloud.com">Apenas iCloud</option>
+                    <option value="bol.com.br">Apenas Bol</option>
+                    <option value="uol.com.br">Apenas UOL</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="quantity">Quantidade de dados a gerar:</label>
+                <input type="number" id="quantity" min="1" max="100" value="5">
+            </div>
+            <button id="generateBtn">Gerar Dados</button>
+        </div>
+
+        <div class="results-section">
+            <h2>Resultados Gerados</h2>
+            <div class="results-grid" id="resultsGrid">
+                <!-- Os resultados serão inseridos aqui via JavaScript -->
+            </div>
+            <button class="download-btn" id="downloadBtn" style="display: none;">Baixar Histórico Atualizado</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

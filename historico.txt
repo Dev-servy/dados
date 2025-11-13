@@ -1,0 +1,95 @@
+NOMES:
+#01 Letícia Ivana Pimentel
+#02 Luiz André Ana Correia Garcia Xavier
+#03 Elisa Clara Guimarães Figueiredo
+#04 Rebeca Carvalho Jacinto Nascimento
+#05 Francisco Garcia Duarte
+#06 Nicole Patrícia Medeiros
+#07 Luiza Carlos Marcos Bezerra Pereira Moraes
+#08 Luiz Antônio Domingues Quintanilha
+#09 Rebeca Maria Benjamin Drummond Ferreira
+#10 Cíntia Marcos Araújo
+#11 Daniela Marcelo Júlia Zimmermann Benevides
+#12 Kátia Laura Vasconcelos Coelho Rodrigues
+#13 Kátia Stella Faria
+#14 Melissa Emanuel Wilma Brito Nogueira
+#15 Catarina Mateus Luna Nunes Barbosa Domingues
+#16 Heitor Isabel Emanuel Neves Franco Pereira
+#17 Daniel Agatha Benevides
+#18 Carlos Catarina Viana Dias Pimentel
+#19 Gabriela Henrique
+#20 Bruno Juliana Letícia Carvalho Ueda Fernandes
+#21 Rafael Ramalho
+#22 Eduardo Borges Bezerra
+#23 Henry Paulo Moreira Fernandes
+#24 Davi Domingues Carvalho
+#25 Luna Lorenzo Benjamin Nogueira
+#26 Júlia Igor Coelho Pereira
+#27 José Trindade Cavalcanti
+#28 Lorenzo Soares Teixeira
+#29 Alexandre Sophia Garcia Ximenes Monteiro
+#30 Sérgio Melo Borges
+
+E-MAILS:
+#01 leticiaivanapimentel2400@yahoo.com
+#02 luizandreanacorreiagarciaxavier6524@bol.com.br
+#03 elisaclaraguimaraesfigueiredo4055@outlook.com
+#04 rebecacarvalhojacintonascimento9063@yahoo.com
+#05 franciscogarciaduarte6480@gmail.com
+#06 nicolepatriciamedeiros9820@gmail.com
+#07 luizacarlosmarcosbezerrapereiramoraes4443@gmail.com
+#08 luizantoniodominguesquintanilha1018@gmail.com
+#09 lady@gmail.com
+#10 cintiamarcosaraujo9657@gmail.com
+#11 benevidesdaniela53@aol.com
+#12 laurarodriguesvascon@aol.com
+#13 fariakatiastella23@icloud.com
+#14 nogueirabrito83@protonmail.com
+#15 roguenunes13@uol.com.br
+#16 isabelneves29@gmail.com
+#17 princedanielbenevide@gmail.com
+#18 pimenteldiascatarina@gmail.com
+#19 henriquegabriela32@gmail.com
+#20 julianaleticia51@gmail.com
+#21 rafaelramalho72@gmail.com
+#22 bezerraeduardo81@gmail.com
+#23 moreirapaulohenry84@gmail.com
+#24 davidomingues37@gmail.com
+#25 nogueiralunabenjamin@gmail.com
+#26 juliapereiraigor88@gmail.com
+#27 cavalcantijose34@gmail.com
+#28 lorenzosoares91@gmail.com
+#29 garciasophiaximenes8@gmail.com
+#30 melosergioborges38@gmail.com
+
+NUMEROS:
+#01 5534972539487
+#02 5543969212082
+#03 5564984029528
+#04 5541972805229
+#05 5565975192345
+#06 5575995084238
+#07 5535958955138
+#08 5589941457899
+#09 5579945114065
+#10 5547940471008
+#11 5546920563835
+#12 5543995014065
+#13 5575932661650
+#14 5542945282255
+#15 5538979918144
+#16 5586992665909
+#17 5515914187593
+#18 5547948387595
+#19 5545918495812
+#20 5544930574840
+#21 5527937620946
+#22 5563992835685
+#23 5581911301783
+#24 5584935139464
+#25 5553994066242
+#26 5527974426342
+#27 5541972052891
+#28 5537984100019
+#29 5565982871313
+#30 5518917367383
